@@ -1,5 +1,6 @@
 Choc is 18×17 mm (WxH), as opposed to MX being 19.05×19.05 (3/4 inch).
 
+- [Cantor](https://github.com/diepala/cantor)
 - [choc_ergo](http://keypcb.xyz/choc_ergo) by keypcb.xyz
 - [Chocorne](https://github.com/davidphilipbarr/36keys/tree/master/42Keys/chocorne) by [davidphilipbarr](https://github.com/davidphilipbarr/)
 - [Chocorne Low](https://github.com/davidphilipbarr/36keys/tree/master/42Keys/chocorne%20low), uses Kailh pg1232 switches
