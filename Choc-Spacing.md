@@ -2,6 +2,7 @@ Choc is 18×17 mm (WxH), as opposed to MX being 19.05×19.05 (3/4 inch).
 
 - [Cantor](https://github.com/diepala/cantor)
   - Cantor 스위치 간격 가로 18mm, 세로 17mm
+- [](https://github.com/mmccoyd/hillside)
 - [zerosprey42](https://github.com/beekeeb/zerosprey42) Unibody
 - [osprey](https://github.com/ebastler/osprey) Unibody
 - [choc_ergo](http://keypcb.xyz/choc_ergo) by keypcb.xyz
